@@ -1,0 +1,12 @@
+.vscode
+/[L|l]ibrary/
+/[T|t]emp/
+/[O|o]bj/
+/[B|b]uilds/
+/[L|l]ogs/
+/[U|u]nityConfiguration/
+*.csproj
+*.sln
+.DS_Store
+*.log
+.utmp
